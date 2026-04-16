@@ -1,0 +1,18 @@
+spec_id: feature-import
+readiness: ready_with_guardrails
+locked_decisions:
+  - Reuse the existing upload service
+  - Keep the first version behind a feature flag
+  - Avoid introducing a new public API
+  - Do not add new tables for v1
+open_questions:
+  - Partial failure behavior still needs agreement
+forbidden_moves:
+  - Add a new public API for v1
+  - Introduce direct database writes that bypass the domain service
+required_checks:
+  - Dry-run validation support
+  - Audit logging
+  - Integration tests
+notes:
+  - Show per-row validation errors in the admin flow

@@ -1,0 +1,15 @@
+{
+  "name": "decisionlayer",
+  "private": true,
+  "version": "0.0.1",
+  "description": "turn bulky specs into the few decisions a developer must review before ai starts coding",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "echo build not yet wired",
+    "test": "echo test not yet wired",
+    "lint": "echo lint not yet wired"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
